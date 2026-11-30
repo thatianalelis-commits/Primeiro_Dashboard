@@ -7,8 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1vHGQxCDvgs9YcajqAza4d13GKuCRRL04
 """
 
-# configurar biblioteca streamlit para permitir a criação do Dashboard.
-!pip install -q streamlit
+
 
 # Fazer os imports:
 import pandas as pd
