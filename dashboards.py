@@ -31,20 +31,6 @@ fig1.show()
 
 print(df['Country'].nunique())
 
-df3 = df.query(
-    "Country == 'Brazil' or \
-     Country == 'India' or \
-     Country == 'United States of America'"
-)
-
-fig1 = px.line(
-    df3,
-    x='Date_reported',
-    y='Cumulative_cases',
-    color='Country',
-    title='COVID-19 - Brasil, Índia e EUA'
-)
-
 fig1.show()
 
 fig1 = px.line(
