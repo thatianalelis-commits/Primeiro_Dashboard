@@ -33,19 +33,5 @@ print(df['Country'].nunique())
 
 fig1.show()
 
-fig1 = px.line(
-    df3,
-    x='Date_reported',
-    y='Cumulative_cases',
-    color='Country',
-    color_discrete_map={
-        'Brazil': 'green',
-        'India': 'orange',
-        'United States of America': 'blue'
-    }
-)
-
-fig1.show()
-
 #Plotar o gráfico criado no ambiente, usando plotly_chart
 st.plotly_chart(fig1, use_container_width=True)
