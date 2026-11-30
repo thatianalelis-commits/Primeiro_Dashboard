@@ -35,3 +35,8 @@ fig1.show()
 
 #Plotar o gráfico criado no ambiente, usando plotly_chart
 st.plotly_chart(fig1, use_container_width=True)
+#outro grafico
+df_brasil_usa=df.query("Country == 'Brazil' or Country == 'United States of America'")
+fig2=px.line(df_brasil_usa, x='Date_reported', y='Cumulative_cases', color='Country', title='Comparativo entre os casos de COVID-19 no Brasil e EUA')
+fig2.update_layout(xaxis_title='Data', yaxis_title='Casos Acumulados', title_font_size=30)
+fig2.show()
