@@ -40,4 +40,4 @@ df_brasil_usa=df.query("Country == 'Brazil' or Country == 'United States of Amer
 fig2=px.line(df_brasil_usa, x='Date_reported', y='Cumulative_cases', color='Country', title='Comparativo entre os casos de COVID-19 no Brasil e EUA')
 fig2.update_layout(xaxis_title='Data', yaxis_title='Casos Acumulados', title_font_size=30)
 fig2.show()
-st.plotly_chart(fig2, use_container_width='stretch')
+st.plotly_chart(fig2, use_container_width=True)
