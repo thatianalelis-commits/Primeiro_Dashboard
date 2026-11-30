@@ -79,47 +79,7 @@ fig3.update_layout(title_font_size=30)
 fig3.show()
 st.plotly_chart(fig3)
 
-"""#VACINAÇÃO
 
-Usando o conjunto de dados vacinacao_corrigido.csv, faça o que se pede:
-a. Configure seu Google Colab para viabilizar a criação do dashboard:
-!pip install -q streamlit
-"""
-
-#Instalar o Streamlit
-!pip install -q streamlit
-
-"""b. Importe as seguintes bibliotecas:
-import pandas as pd
-import plotly.express as px
-import streamlit as st
-
-"""
-
-#Importar as bibliotecas
-import pandas as pd
-import plotly.express as px
-import streamlit as st
-
-"""c. Deixe configurado o layout da página para que o streamlit use a tela inteira.
-(Dica: use st.set_page_config() );
-
-"""
-
-st.set_page_config(
-    page_title='Dashboard Vacinação COVID-19',
-    layout='wide'
-)
-
-"""d. Crie uma variável df e atribua a mesma a leitura do arquivo de Vacinação.
-
-"""
-
-# Criar a variável df e carregar o arquivo CSV
-
-df = pd.read_csv('vacinacao.csv')
-
-"""e. Dê um nome para seu painel (Dica: use st.title() )."""
 
 #dar um título para o dashboard
 st.title('DASHVACINAÇÃO: Dados de Vacinação COVID-19 - 2021')
