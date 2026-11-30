@@ -51,6 +51,4 @@ fig3.update_layout(title_font_size=30)
 fig3.show()
 st.plotly_chart(fig3)
 
-st.title('DASHVACINAÇÃO: Dados de Vacinação COVID-19 - 2021')
 
-df = pd.read_csv('vacinacao.csv')
